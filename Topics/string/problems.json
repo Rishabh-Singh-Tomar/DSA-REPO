@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2026-12-31T05:27:44.239Z",
+  "problems": [
+    {
+      "frontendId": "3813",
+      "title": "Vowel-Consonant Score",
+      "slug": "vowel-consonant-score",
+      "problemName": "3813-vowel-consonant-score",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/vowel-consonant-score/",
+      "folderPath": "3813-vowel-consonant-score/",
+      "readmePath": "3813-vowel-consonant-score/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3813-vowel-consonant-score.cpp",
+          "path": "3813-vowel-consonant-score/3813-vowel-consonant-score.cpp",
+          "sha": "f6c65d49be0b2cf782d741e2a4c68f1c212bcd79",
+          "lastSyncedAt": "2026-12-31T05:27:44.239Z"
+        }
+      ]
+    }
+  ]
+}
