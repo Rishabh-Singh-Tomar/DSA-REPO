@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T05:27:08.912Z",
+  "updatedAt": "2026-12-31T05:27:30.000Z",
   "problems": [
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0905-sort-array-by-parity.cpp",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.cpp",
+          "sha": "f42a832ec25b503eb60cad3d03f750cac5856160",
+          "lastSyncedAt": "2026-12-31T05:27:30.000Z"
+        }
+      ]
+    },
     {
       "frontendId": "1352",
       "title": "Product of the Last K Numbers",
